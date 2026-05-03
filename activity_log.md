@@ -6,3 +6,4 @@
 - `2026-04-23 13:19:23 +0530` — polish documentation notes
 - `2026-05-03 14:33:26 +0530` — minor cleanup
 - `2026-05-03 14:54:01 +0530` — fix off-by-one bug
+- `2026-05-03 15:55:43 +0530` — clean up vector index benchmarks
