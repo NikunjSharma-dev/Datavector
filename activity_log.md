@@ -7,3 +7,4 @@
 - `2026-05-03 14:33:26 +0530` — minor cleanup
 - `2026-05-03 14:54:01 +0530` — fix off-by-one bug
 - `2026-05-03 15:55:43 +0530` — clean up vector index benchmarks
+- `2026-05-03 16:35:43 +0530` — experiment with chunk overlap sizing
