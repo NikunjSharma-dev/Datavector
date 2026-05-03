@@ -4,3 +4,4 @@
 - `2026-04-21 18:21:30 +0530` — adjust embedding batching notes
 - `2026-04-23 11:57:59 +0530` — fix off-by-one bug
 - `2026-04-23 13:19:23 +0530` — polish documentation notes
+- `2026-05-03 14:33:26 +0530` — minor cleanup
