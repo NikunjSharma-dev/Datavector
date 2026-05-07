@@ -10,3 +10,4 @@
 - `2026-05-03 16:35:43 +0530` — experiment with chunk overlap sizing
 - `2026-05-03 17:44:09 +0530` — clean up vector index benchmarks
 - `2026-05-07 16:51:35 +0530` — improve error messages
+- `2026-05-07 17:12:40 +0530` — update notes
