@@ -13,3 +13,4 @@
 - `2026-05-07 17:12:40 +0530` — update notes
 - `2026-05-21 13:23:45 +0530` — adjust logging output
 - `2026-05-28 11:14:59 +0530` — reorganize module structure
+- `2026-05-28 12:17:27 +0530` — experiment with chunk overlap sizing
