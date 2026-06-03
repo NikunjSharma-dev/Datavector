@@ -15,3 +15,4 @@
 - `2026-05-28 11:14:59 +0530` — reorganize module structure
 - `2026-05-28 12:17:27 +0530` — experiment with chunk overlap sizing
 - `2026-05-28 13:29:50 +0530` — fix edge case
+- `2026-06-03 12:16:05 +0530` — update notes
