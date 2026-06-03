@@ -16,3 +16,4 @@
 - `2026-05-28 12:17:27 +0530` — experiment with chunk overlap sizing
 - `2026-05-28 13:29:50 +0530` — fix edge case
 - `2026-06-03 12:16:05 +0530` — update notes
+- `2026-06-03 13:05:18 +0530` — adjust embedding batching notes
