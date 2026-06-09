@@ -17,3 +17,4 @@
 - `2026-05-28 13:29:50 +0530` — fix edge case
 - `2026-06-03 12:16:05 +0530` — update notes
 - `2026-06-03 13:05:18 +0530` — adjust embedding batching notes
+- `2026-06-09 17:19:42 +0530` — tighten validation checks
