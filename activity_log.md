@@ -20,3 +20,4 @@
 - `2026-06-09 17:19:42 +0530` — tighten validation checks
 - `2026-06-09 18:26:52 +0530` — fix off-by-one bug
 - `2026-06-09 19:53:42 +0530` — experiment with chunk overlap sizing
+- `2026-06-11 14:47:46 +0530` — minor cleanup
