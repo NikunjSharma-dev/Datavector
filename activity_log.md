@@ -22,3 +22,4 @@
 - `2026-06-09 19:53:42 +0530` — experiment with chunk overlap sizing
 - `2026-06-11 14:47:46 +0530` — minor cleanup
 - `2026-06-12 15:45:36 +0530` — reorganize module structure
+- `2026-06-12 17:00:52 +0530` — clean up vector index benchmarks
