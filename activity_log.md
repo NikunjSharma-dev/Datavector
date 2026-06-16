@@ -23,3 +23,4 @@
 - `2026-06-11 14:47:46 +0530` — minor cleanup
 - `2026-06-12 15:45:36 +0530` — reorganize module structure
 - `2026-06-12 17:00:52 +0530` — clean up vector index benchmarks
+- `2026-06-16 12:27:25 +0530` — adjust embedding batching notes
