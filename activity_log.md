@@ -25,3 +25,4 @@
 - `2026-06-12 17:00:52 +0530` — clean up vector index benchmarks
 - `2026-06-16 12:27:25 +0530` — adjust embedding batching notes
 - `2026-06-16 12:46:58 +0530` — clean up vector index benchmarks
+- `2026-06-16 14:11:39 +0530` — improve error messages
