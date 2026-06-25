@@ -27,3 +27,4 @@
 - `2026-06-16 12:46:58 +0530` — clean up vector index benchmarks
 - `2026-06-16 14:11:39 +0530` — improve error messages
 - `2026-06-20 11:16:59 +0530` — minor cleanup
+- `2026-06-25 12:05:39 +0530` — reorganize module structure
