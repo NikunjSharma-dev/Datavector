@@ -29,3 +29,4 @@
 - `2026-06-20 11:16:59 +0530` — minor cleanup
 - `2026-06-25 12:05:39 +0530` — reorganize module structure
 - `2026-07-06 18:42:10 +0530` — experiment with chunk overlap sizing
+- `2026-07-06 19:25:17 +0530` — improve error messages
